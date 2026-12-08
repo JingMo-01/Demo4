@@ -1,0 +1,33 @@
+:root { color-scheme: light; font:16px/1.5 "Inter","Microsoft YaHei",sans-serif; background:#f1f5f3; color:#152d2b; --accent:#11675c; --border:#d7e4de; }
+* {box-sizing:border-box}
+body {margin:0}
+main {max-width:1120px;margin:auto;padding:25px 24px}
+header {margin-bottom:19px}
+header p {margin:0;color:#50635d}
+.kicker {color:#126054;font-size:.83rem;font-weight:700}
+h1 {font-size:clamp(2.3rem,6vw,3.6rem);line-height:1.12;letter-spacing:-.04em;margin:12px 0}
+h2 {font-size:1.18rem;margin:0 0 12px}
+.layout {display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px;align-items:start}
+.panel {padding:21px 24px;background:white;border:1px solid var(--border);border-radius:12px}
+.case-label,.row {display:flex;align-items:center;justify-content:space-between;gap:8px}
+select,button {font:inherit;font-size:.86rem;color:#17423d;background:white;border:1px solid #afc6bb;border-radius:6px;padding:6px 9px}
+button,summary,select {cursor:pointer}
+button:hover {background:#e8f4ef}
+button:disabled {opacity:.5;cursor:default}
+.primary,.primary:hover {background:var(--accent);color:#fff;border-color:var(--accent)}
+.note {color:#52655f;font-size:.85rem;margin:9px 0}
+.actions {display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.row {font-size:.89rem;padding:4px 0;border-top:1px solid #e8eeeb}
+.row select {min-width:76px}
+.result {margin:20px 0}
+.result-title {display:flex;justify-content:space-between;gap:7px;font-weight:650}
+.bar {height:8px;margin-top:7px;border-radius:6px;background:#e8f0ec;overflow:hidden}
+.bar span {display:block;height:100%;background:#238677}
+.result:first-child .bar span {background:var(--accent)}
+.truth {background:#ecf4ef;padding:9px 12px;border-radius:6px}
+details {border-top:1px solid var(--border);padding-top:10px;margin-top:15px}
+summary {font-weight:600}
+#factors p {font-size:.82rem;border-bottom:1px solid #e6eeea;padding-bottom:5px;overflow-wrap:anywhere}
+footer {font-size:.78rem;color:#52655f;margin-top:17px}
+@media (max-width:780px) {.layout{grid-template-columns:1fr}main{padding:24px 14px}.panel{padding:17px}}
+
